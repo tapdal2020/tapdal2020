@@ -21,4 +21,4 @@ Plus a growing toolbelt of LLM plumbing: Claude Code, OpenAI-compatible APIs, NV
 ## 📫 Reach me
 
 - Right here on GitHub — issues and discussions welcome
-- [LinkedIn](https://www.linkedin.com/in/taylor-williamson-tapdal2020)
+- [LinkedIn](https://www.linkedin.com/in/taylor-williamson-2020)
