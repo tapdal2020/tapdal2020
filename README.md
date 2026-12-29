@@ -1,24 +1,33 @@
-# Hi, I'm Taylor 👋
+<a href="https://nightlaunchstudio.com"><img src="img/banner.svg" alt="Houston, we have a website. Night Launch Studio, built after dark, from Houston." width="100%"></a>
 
-Software developer at **Employer Flexible**, where I build internal tooling and keep the systems humming. Lately most of my energy goes into making AI actually *useful* — agent-driven knowledge bases for work, and side projects that solve real problems in my own life.
+### Mission control here. I'm Taylor. 👋
 
-## 🔨 What I'm building
+By night I run **[Night Launch Studio](https://nightlaunchstudio.com)**, where I build websites for Houston-area small businesses. This city has been sending people to space for over sixty years. Getting a plumber onto the internet felt doable.
 
-- **[clean-playlist](https://github.com/tapdal2020/clean-playlist)** — turns any Spotify playlist into a family-friendly version. An AI pass judges flagged lyrics *in context* ("shot" in a love song ≠ "shot" in a drive-by) instead of blanket-banning words, swaps in official clean edits, and lets you review every call. Built for family gatherings and my son's ears.
-- **EFLEX Knowledge Base** *(private)* — a Claude-driven knowledge base that serves as permanent context for logging work and connecting related issues and concepts.
+**[🚀 See the site](https://nightlaunchstudio.com)** &nbsp;·&nbsp; **[🛰️ Ask for a free sample](https://nightlaunchstudio.com/intake)**
 
-## 🧰 Stack
+## 🧑‍🚀 Meet the crew
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+Six made-up businesses, six working designs. None of them are real, and all of them would love your call. Click one and tap around.
 
-Plus a growing toolbelt of LLM plumbing: Claude Code, OpenAI-compatible APIs, NVIDIA NIM.
+| | | |
+|:---:|:---:|:---:|
+| [<img src="img/dogleg-plumbing.jpg" alt="Dogleg Plumbing sample site" width="260">](https://nightlaunchstudio.com/samples/dogleg-plumbing/)<br>**Dogleg Plumbing**<br>For when the phone number needs to be huge | [<img src="img/three-herons-lawn-care.jpg" alt="Three Herons Lawn Care sample site" width="260">](https://nightlaunchstudio.com/samples/three-herons-lawn-care/)<br>**Three Herons Lawn Care**<br>Quotes first, herons second | [<img src="img/second-gear-auto-repair.jpg" alt="Second Gear Auto Repair sample site" width="260">](https://nightlaunchstudio.com/samples/second-gear-auto-repair/)<br>**Second Gear Auto Repair**<br>Hours and address before the small talk |
+| [<img src="img/slow-sunday-panaderia.jpg" alt="Slow Sunday Panaderia sample site" width="260">](https://nightlaunchstudio.com/samples/slow-sunday-panaderia/)<br>**Slow Sunday Panaderia**<br>Do not open while hungry | [<img src="img/left-shelf-goods.jpg" alt="Left Shelf Goods sample site" width="260">](https://nightlaunchstudio.com/samples/left-shelf-goods/)<br>**Left Shelf Goods**<br>The products do the talking | [<img src="img/water-oak-saturday-market.jpg" alt="Water Oak Saturday Market sample site" width="260">](https://nightlaunchstudio.com/samples/water-oak-saturday-market/)<br>**Water Oak Saturday Market**<br>Always knows when Saturday is |
 
-## 📫 Reach me
+## 📋 Launch sequence
 
-- Right here on GitHub — issues and discussions welcome
-- [LinkedIn](https://www.linkedin.com/in/taylor-williamson-2020)
+- **T-3** · You send me your business name.
+- **T-2** · I build a free sample with your logo, hours and services.
+- **T-1** · Like it? Pay half, then tell me what to change. Don't like it? You owe nothing. Mission scrubbed, no hard feelings.
+- **T-0** · Your site goes live. 🚀
+
+<details>
+<summary><b>🔴 Do not press this button</b></summary>
+<br>
+
+You pressed it. Every mission needs someone like you.
+
+Since you're here: do you know a Houston business whose website still says "Copyright 2011"? Or one with no website at all? [Send them my way](https://nightlaunchstudio.com/intake). The sample is free, and I'll be up anyway.
+
+</details>
